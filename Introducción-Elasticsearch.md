@@ -1,0 +1,7 @@
+[Elasticsearch](https://www.elastic.co/products/elasticsearch) (ES), es un software basado en [Apache Lucene](https://lucene.apache.org/), y en líneas generales se utiliza para realizar búsquedas sobre colecciones de datos. Datos que son indexados por el motor de ES. Los datos son estructurados, ES trabaja sobre documentos JSON.
+
+Alrededor de ES hay todo un ecosistema de herramientas que trabajan de forma sinérgica con dicho motor.
+
+Dentro de la competencia de Elasticsearch (como contrapartida propietaria) están p.ej.: Google Search Appliance, que viene a ser el producto para empresa de Google, destilado de su producto estrella que es el buscador Web [Elasticsearch vs GSA](https://www.spantree.net/blog/2013/09/04/elasticsearch-vs-google-search-appliance.html).
+
+Una primera diferencia es que GSA trabaja con datos no estructurados (documentos de texto plano), y en ES debe haber una transformación previa, o un streaming desde alguna herramienta que convierta la información no estructurada en formato JSON. Por así decirlo, ES está desprovista de una herramienta de *crawling* *out of the box*; pero eso no implica que no pueda combinarse con cualquier método para estructurar dicha información en tiempo real o de tipo ETL.
